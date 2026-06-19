@@ -1,0 +1,17 @@
+* {
+	font-size: 36pt;
+	color: blue;
+	background-color: silver;
+}
+
+p. klasa_nieuniwersalna_voitiuk{
+	font-size: 33pt;
+	color: purple;
+}
+
+.klasa_uniwersalna_voitiuk {
+	font-size: 32 pt;
+	color: green;
+}
+
+/* Voitiuk Z57_css */

@@ -1,0 +1,14 @@
+p{
+    color: red;
+    font-size: 22pt;
+}
+p[title="gruby_voitiuk"]{
+    text-decoration: solid;
+    color: green;   
+    font-size: 17pt;
+}
+#dlawszystkich_voitiuk{
+    color: yellow;
+    font-size: 10pt;
+    font-family: arial;
+}
